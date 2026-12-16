@@ -1,0 +1,6 @@
+{
+  "name": "kota-bekcisi",
+  "version": "0.1.0",
+  "description": "Yazı kutusunun üstünde bağlam ve kota doluluğunu gösterir; dolmaya yaklaşınca uyarır ve tek dokunuşla sıkıştırır.",
+  "types": "./types/index.d.ts"
+}

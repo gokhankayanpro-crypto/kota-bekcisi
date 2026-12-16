@@ -1,0 +1,5 @@
+{
+  "name": "kota-bekcisi",
+  "owner": { "name": "gokhankayanpro-crypto" },
+  "plugins": [{ "name": "kota-bekcisi", "source": "./" }]
+}
