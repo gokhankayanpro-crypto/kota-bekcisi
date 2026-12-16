@@ -1,6 +1,6 @@
 # kota-bekcisi
 
-Claude Code'da yazı kutusunun hemen üstünde bağlam (konuşmanın doldurduğu alan) ve kota (5 saatlik / haftalık kullanım limiti) doluluğunu renkli bir şeritte gösterir. Masaüstü uygulamasında, mobilde, VS Code'da ve terminalde çalışır.
+Claude Code'da bağlam (konuşmanın doldurduğu alan) ve kota (5 saatlik / haftalık kullanım limiti) dolmaya yaklaşınca uyarır. Şeridi çizen yerlerde (ör. terminal) yazı kutusunun üstünde renkli bir şerit gösterir; çizmeyen yerlerde (ör. bulut oturumunu gösteren masaüstü ve telefon uygulaması) uyarıyı Claude yanıtının sonuna yazar.
 
 - Bağlam %50'yi (ya da 200 bin token'ı) geçince bildirim çıkarır ve "yeni konuya geçiyorsan /clear yaz" der.
 - Şeritteki **Şimdi sıkıştır** düğmesi konuşmayı tek dokunuşla sıkıştırır (`/compact` ile aynı).
